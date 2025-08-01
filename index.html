@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exemplo - addEventListener</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Entendendo o addEventListener</h1>
+    <p>
+      O <code>addEventListener</code> é um método em JavaScript usado para registrar funções que devem ser executadas quando certos eventos acontecem, como cliques, digitação, carregamento de página, entre outros.
+    </p>
+
+    <p>Exemplo básico: clique em um dos botões abaixo para ver diferentes ações.</p>
+
+    <button id="botao1">Mudar cor do texto</button>
+    <button id="botao2">Exibir alerta</button>
+    <button id="botao3">Mostrar/Ocultar texto</button>
+
+    <p id="mensagem">Esse texto mudará com as ações dos botões!</p>
+
+    <h2>Código JavaScript:</h2>
+    <pre><code>
+        document.getElementById("botao1").addEventListener("click", () => {
+          document.getElementById("mensagem").style.color = "red";
+        });
+        
+        document.getElementById("botao2").addEventListener("click", () => {
+          alert("Você clicou no botão 2!");
+        });
+        
+        document.getElementById("botao3").addEventListener("click", () => {
+          const msg = document.getElementById("mensagem");
+          msg.style.display = msg.style.display === "none" ? "block" : "none";
+        });
+            </code></pre>
+          </div>
+        
+          <script src="script.js"></script>
+        </body>
+        </html>
